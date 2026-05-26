@@ -1,6 +1,6 @@
 "use client";
 
-import NavbarLayoutFloatingOverlay from '@/components/navbar/NavbarLayoutFloatingFloatingOverlay/NavbarLayoutFloatingOverlay';
+import NavbarLayoutFloatingOverlay from '@/components/navbar/NavbarLayoutFloatingOverlay/NavbarLayoutFloatingOverlay';
 import HeroOverlayTestimonial from '@/components/sections/hero/HeroOverlayTestimonial';
 import TextAbout from '@/components/sections/about/TextAbout';
 import FeatureCardTwentyOne from '@/components/sections/feature/FeatureCardTwentyOne';
