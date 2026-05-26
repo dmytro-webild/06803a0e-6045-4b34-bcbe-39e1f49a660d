@@ -91,12 +91,12 @@ export default function LandingPage() {
           testimonialRotationInterval={5000}
           tag="Achieve Your Best Grades"
           tagIcon={Sparkles}
-          tagAnimation="reveal-blur"
+          tagAnimation="blur-reveal"
           buttons={[
             { text: "Get Started", href: "#contact" },
             { text: "Try Free", href: "#contact" }
           ]}
-          buttonAnimation="bounce-effect"
+          buttonAnimation="blur-reveal"
           avatars={[
             { src: "http://img.b2bpic.net/free-photo/portrait-beautiful-redhead-lady_23-2148339146.jpg", alt: "female university student headshot" },
             { src: "http://img.b2bpic.net/free-photo/close-up-pensive-student-with-open-book_1098-2246.jpg", alt: "male university student portrait serious" },
@@ -117,7 +117,6 @@ export default function LandingPage() {
       <div id="about" data-section="about">
         <TextAbout
           title="Your AI Companion for Academic Excellence"
-          description="Student Life AI is meticulously crafted to empower students across South Africa. From personalized study plans and AI-powered tutoring to assignment tracking and exam preparation, our platform provides everything you need to navigate university life with confidence and achieve outstanding results. Streamline your studies, organize your tasks, and boost your productivity with intelligent tools at your fingertips."
           buttons={[
             { text: "Learn More", href: "#features" }
           ]}
@@ -131,7 +130,7 @@ export default function LandingPage() {
           description="Discover powerful AI features designed to transform your study habits and boost your productivity."
           tag="Core Features"
           tagIcon={Lightbulb}
-          tagAnimation="reveal-blur"
+          tagAnimation="blur-reveal"
           accordionItems={[
             {
               id: "ai-tutor",              title: "AI Tutor: Personalized Learning",              content: "Get instant, easy-to-understand explanations for any topic, tailored to your course and module context. Our AI adapts to your learning style, providing concise, educational, and student-friendly responses. With conversation history and suggested prompts, learning becomes interactive and efficient."
@@ -148,7 +147,7 @@ export default function LandingPage() {
           ]}
           imageSrc="http://img.b2bpic.net/free-photo/group-adult-students-using-vr-headsets-computer-class_74855-1934.jpg"
           imageAlt="student ai chat interface"
-          mediaAnimation="reveal-blur"
+          mediaAnimation="blur-reveal"
           mediaPosition="right"
           useInvertedBackground={false}
         />
@@ -160,7 +159,7 @@ export default function LandingPage() {
           description="Stay motivated and see your academic growth with personalized metrics and insights."
           tag="Your Achievements"
           tagIcon={Award}
-          tagAnimation="reveal-blur"
+          tagAnimation="blur-reveal"
           metrics={[
             { id: "1", icon: GraduationCap, title: "Study Streak", value: "245 Days" },
             { id: "2", icon: Target, title: "Assignments Completed", value: "180+" },
@@ -179,7 +178,7 @@ export default function LandingPage() {
           description="Join a growing community of successful students leveraging AI to excel in their studies, from institutions across South Africa."
           tag="Academic Endorsements"
           tagIcon={Globe}
-          tagAnimation="reveal-blur"
+          tagAnimation="blur-reveal"
           names={[
             "University of Cape Town (UCT)",            "University of the Witwatersrand (Wits)",            "Stellenbosch University",            "University of Pretoria (UP)",            "Rhodes University",            "University of KwaZulu-Natal (UKZN)",            "University of Johannesburg (UJ)"
           ]}
@@ -194,7 +193,7 @@ export default function LandingPage() {
           description="Hear from students who transformed their academic journey and boosted their confidence with Student Life AI."
           tag="Student Success Stories"
           tagIcon={CheckCircle}
-          tagAnimation="reveal-blur"
+          tagAnimation="blur-reveal"
           testimonials={[
             { id: "1", name: "Sarah Johnson", role: "BCom Student", company: "UCT", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/portrait-young-woman-street_641386-1075.jpg", imageAlt: "female university student headshot" },
             { id: "2", name: "Michael Chen", role: "BSc Engineering", company: "Wits", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/african-man-posed-street-city-wear-blue-shirt-black-pants_627829-2976.jpg", imageAlt: "male university student portrait serious" },
@@ -215,7 +214,7 @@ export default function LandingPage() {
           description="Choose the plan that fits your academic needs and unlock advanced AI capabilities to excel."
           tag="Transparent Pricing"
           tagIcon={DollarSign}
-          tagAnimation="reveal-blur"
+          tagAnimation="blur-reveal"
           plans={[
             {
               id: "free",              badge: "Starter",              badgeIcon: Sparkles,
@@ -257,7 +256,7 @@ export default function LandingPage() {
               id: "5",              title: "Can I use Student Life AI on my mobile device?",              content: "Absolutely! Student Life AI is built with a mobile-first responsive design, optimized for Android, iPhone, and tablets, ensuring a seamless experience across all your devices."
             }
           ]}
-          faqsAnimation="reveal-blur"
+          faqsAnimation="blur-reveal"
           textPosition="left"
           useInvertedBackground={true}
         />
@@ -288,7 +287,6 @@ export default function LandingPage() {
             { icon: Film, href: "https://youtube.com", ariaLabel: "YouTube" },
             { icon: Github, href: "https://github.com", ariaLabel: "GitHub" }
           ]}
-          useInvertedBackground={true}
         />
       </div>
     </ThemeProvider>
