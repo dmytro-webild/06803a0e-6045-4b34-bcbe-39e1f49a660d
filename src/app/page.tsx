@@ -1,6 +1,6 @@
 "use client";
 
-import NavbarLayoutFloatingOverlay from '@/components/navbar/NavbarLayoutFloatingOverlay/NavbarLayoutFloatingOverlay';
+import NavbarLayoutFloatingOverlay from '@/components/navbar/NavbarLayoutFloatingFloatingOverlay/NavbarLayoutFloatingOverlay';
 import HeroOverlayTestimonial from '@/components/sections/hero/HeroOverlayTestimonial';
 import TextAbout from '@/components/sections/about/TextAbout';
 import FeatureCardTwentyOne from '@/components/sections/feature/FeatureCardTwentyOne';
@@ -96,7 +96,7 @@ export default function LandingPage() {
             { text: "Get Started", href: "#contact" },
             { text: "Try Free", href: "#contact" }
           ]}
-          buttonAnimation="bounce-effect"
+          buttonAnimation="blur-reveal"
           avatars={[
             { src: "http://img.b2bpic.net/free-photo/portrait-beautiful-redhead-lady_23-2148339146.jpg", alt: "female university student headshot" },
             { src: "http://img.b2bpic.net/free-photo/close-up-pensive-student-with-open-book_1098-2246.jpg", alt: "male university student portrait serious" },
